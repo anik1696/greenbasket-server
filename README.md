@@ -44,6 +44,6 @@ npm run dev
 ```
 
 ## Live API & Repo Links
-- Live Server URL: *(update after Render deployment)*
-- Client Repository: *(update with GitHub link)*
-- Server Repository: *(update with GitHub link)*
+- Live Server URL: *(will be updated after Render deployment)*
+- Client Repository: https://github.com/anik1696/greenbasket-client
+- Server Repository: https://github.com/anik1696/greenbasket-server
