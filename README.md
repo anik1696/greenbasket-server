@@ -9,7 +9,7 @@ Provides a secure, centralized API connecting Bangladeshi grocery shoppers, loca
 - Role-based authentication and JWT verification (`admin`, `store_manager`, `customer`)
 - Store-scoped product and order management for Store Managers
 - Advanced product search, multi-filter, sort, and server-side pagination
-- Multi-store cart splitting on checkout (**Cash on Delivery + SSLCommerz Sandbox/Live**, with Stripe Checkout support)
+- Multi-store cart splitting on checkout (**Cash on Delivery + Stripe Checkout** with webhook verification, plus SSLCommerz routes ready as an option)
 - Server-side SSLCommerz validation API (`success`, `fail`, `cancel`, `ipn`) and automatic cleanup if gateway session creation fails
 - MongoDB aggregation pipelines powering Admin, Store Manager, and Customer dashboards
 - Google Gemini AI Grocery Assistant (`gemini-3.5-flash-lite`) grounded in the live product catalog
